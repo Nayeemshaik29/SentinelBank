@@ -81,6 +81,16 @@
       ],
       "port": 3031,
       "autoPort": false
+    },
+    {
+      "name": "film-sample",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-I",
+        "-c",
+        "import http.server,functools;h=functools.partial(http.server.SimpleHTTPRequestHandler,directory='/private/tmp/claude-501/-Users-shaiknayeembasha-Documents-sentinelbank/ef0288f6-f95e-41a8-9614-ff77ce86fff5/scratchpad/film-preview');http.server.ThreadingHTTPServer(('127.0.0.1',4337),h).serve_forever()"
+      ],
+      "port": 4337
     }
   ]
 }
