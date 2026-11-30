@@ -90,6 +90,24 @@
         "/private/tmp/claude-501/-Users-shaiknayeembasha-Documents-sentinelbank/ef0288f6-f95e-41a8-9614-ff77ce86fff5/scratchpad/serve.py"
       ],
       "port": 4337
+    },
+    {
+      "name": "fresherpilot-web",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "API_PROXY_TARGET=http://localhost:8090",
+        "npm",
+        "--prefix",
+        "/Users/shaiknayeembasha/Documents/fresherpilot/frontend",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5174",
+        "--strictPort"
+      ],
+      "port": 5174,
+      "autoPort": false
     }
   ]
 }
