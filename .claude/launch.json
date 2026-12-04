@@ -108,6 +108,22 @@
       ],
       "port": 5174,
       "autoPort": false
+    },
+    {
+      "name": "fresherpilot-preview",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/shaiknayeembasha/Documents/fresherpilot/frontend",
+        "run",
+        "preview",
+        "--",
+        "--port",
+        "5176",
+        "--strictPort"
+      ],
+      "port": 5176,
+      "autoPort": false
     }
   ]
 }
