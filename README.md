@@ -397,4 +397,4 @@ The original plan, including the cut line, is in [PLAN.md](PLAN.md).
 ## Author
 
 **Shaik Nayeem Basha**, Associate Software Engineer, focused on Java, Spring Boot and event-driven systems.
-[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/nayeem-shaik29/)
